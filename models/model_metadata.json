@@ -1,0 +1,530 @@
+{
+  "best_model_name": "Random Forest",
+  "best_model_category": "Ensemble Bagging",
+  "best_model_scenario": "3. Hyperparameter Tuning",
+  "best_metrics": {
+    "Skenario": "3. Hyperparameter Tuning",
+    "Kategori": "Ensemble Bagging",
+    "Model": "Random Forest",
+    "Accuracy": 0.8513,
+    "Precision": 0.6858,
+    "Recall": 0.7474,
+    "F1-Score": 0.7153,
+    "ROC-AUC": 0.8995
+  },
+  "best_params": {
+    "cv_f1": 0.7048,
+    "params": {
+      "clf__n_estimators": "200",
+      "clf__min_samples_split": "4",
+      "clf__min_samples_leaf": "10",
+      "clf__max_features": "0.4",
+      "clf__max_depth": "8",
+      "clf__class_weight": "{0: 1, 1: 2.2}"
+    }
+  },
+  "all_best_params": {
+    "Logistic Regression": {
+      "cv_f1": 0.7129,
+      "params": {
+        "clf__C": "0.5",
+        "clf__class_weight": "{0: 1, 1: 2.0}"
+      }
+    },
+    "Random Forest": {
+      "cv_f1": 0.7048,
+      "params": {
+        "clf__n_estimators": "200",
+        "clf__min_samples_split": "4",
+        "clf__min_samples_leaf": "10",
+        "clf__max_features": "0.4",
+        "clf__max_depth": "8",
+        "clf__class_weight": "{0: 1, 1: 2.2}"
+      }
+    },
+    "Voting (LR + KNN + DT)": {
+      "cv_f1": 0.7088,
+      "params": {
+        "clf__weights": "[3, 1, 1]",
+        "clf__lr__class_weight": "{0: 1, 1: 2.2}",
+        "clf__lr__C": "0.5",
+        "clf__knn__weights": "distance",
+        "clf__knn__n_neighbors": "25",
+        "clf__dt__min_samples_leaf": "25",
+        "clf__dt__max_depth": "10",
+        "clf__dt__class_weight": "{0: 1, 1: 2.0}"
+      }
+    }
+  },
+  "best_confusion_matrix": [
+    [
+      2546,
+      328
+    ],
+    [
+      242,
+      716
+    ]
+  ],
+  "comparison_9_models": [
+    {
+      "Skenario": "1. Direct Modeling",
+      "Kategori": "Konvensional",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8358,
+      "Precision": 0.7014,
+      "Recall": 0.5976,
+      "F1-Score": 0.6454,
+      "ROC-AUC": 0.8667
+    },
+    {
+      "Skenario": "1. Direct Modeling",
+      "Kategori": "Ensemble Bagging",
+      "Model": "Random Forest",
+      "Accuracy": 0.9644,
+      "Precision": 0.9589,
+      "Recall": 0.896,
+      "F1-Score": 0.9264,
+      "ROC-AUC": 0.9893
+    },
+    {
+      "Skenario": "1. Direct Modeling",
+      "Kategori": "Ensemble Voting",
+      "Model": "Voting (LR + KNN + DT)",
+      "Accuracy": 0.8754,
+      "Precision": 0.8754,
+      "Recall": 0.5848,
+      "F1-Score": 0.7012,
+      "ROC-AUC": 0.9176
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Kategori": "Konvensional",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8205,
+      "Precision": 0.6053,
+      "Recall": 0.81,
+      "F1-Score": 0.6929,
+      "ROC-AUC": 0.8988
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Kategori": "Ensemble Bagging",
+      "Model": "Random Forest",
+      "Accuracy": 0.8557,
+      "Precision": 0.7194,
+      "Recall": 0.6931,
+      "F1-Score": 0.706,
+      "ROC-AUC": 0.8962
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Kategori": "Ensemble Voting",
+      "Model": "Voting (LR + KNN + DT)",
+      "Accuracy": 0.8291,
+      "Precision": 0.6681,
+      "Recall": 0.6284,
+      "F1-Score": 0.6477,
+      "ROC-AUC": 0.8756
+    },
+    {
+      "Skenario": "3. Hyperparameter Tuning",
+      "Kategori": "Konvensional",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8429,
+      "Precision": 0.6679,
+      "Recall": 0.739,
+      "F1-Score": 0.7017,
+      "ROC-AUC": 0.8989
+    },
+    {
+      "Skenario": "3. Hyperparameter Tuning",
+      "Kategori": "Ensemble Bagging",
+      "Model": "Random Forest",
+      "Accuracy": 0.8513,
+      "Precision": 0.6858,
+      "Recall": 0.7474,
+      "F1-Score": 0.7153,
+      "ROC-AUC": 0.8995
+    },
+    {
+      "Skenario": "3. Hyperparameter Tuning",
+      "Kategori": "Ensemble Voting",
+      "Model": "Voting (LR + KNN + DT)",
+      "Accuracy": 0.851,
+      "Precision": 0.6997,
+      "Recall": 0.7077,
+      "F1-Score": 0.7037,
+      "ROC-AUC": 0.8981
+    }
+  ],
+  "feature_columns": [
+    "product_weight_kg",
+    "customer_segment",
+    "order_priority",
+    "delivery_status",
+    "package_size",
+    "product_category",
+    "account_age_months",
+    "order_value_band",
+    "payment_method",
+    "promised_delivery_days",
+    "warehouse_processing_hours",
+    "shipping_method",
+    "customer_rating",
+    "delivery_attempts",
+    "survey_satisfaction_score",
+    "order_amount_hike_pct",
+    "support_contact_count",
+    "locker_distance_km",
+    "preferred_contact_channel",
+    "estimated_monthly_spend_usd"
+  ],
+  "numeric_columns": [
+    "product_weight_kg",
+    "locker_distance_km",
+    "account_age_months",
+    "promised_delivery_days",
+    "warehouse_processing_hours",
+    "customer_rating",
+    "delivery_attempts",
+    "survey_satisfaction_score",
+    "order_amount_hike_pct",
+    "support_contact_count",
+    "estimated_monthly_spend_usd"
+  ],
+  "ordinal_columns": [
+    "order_priority",
+    "package_size",
+    "order_value_band"
+  ],
+  "nominal_columns": [
+    "customer_segment",
+    "delivery_status",
+    "product_category",
+    "payment_method",
+    "shipping_method",
+    "preferred_contact_channel"
+  ],
+  "category_options": {
+    "order_priority": [
+      "Low",
+      "Normal",
+      "High",
+      "Urgent"
+    ],
+    "package_size": [
+      "Small",
+      "Medium",
+      "Large",
+      "Oversized"
+    ],
+    "order_value_band": [
+      "10-49",
+      "50-99",
+      "100-499",
+      "500-999",
+      "1000+"
+    ],
+    "customer_segment": [
+      "Consumer",
+      "Enterprise",
+      "Premium",
+      "Small Business"
+    ],
+    "delivery_status": [
+      "Delayed",
+      "Delivered",
+      "Failed Delivery",
+      "In Transit"
+    ],
+    "product_category": [
+      "Automotive",
+      "Beauty",
+      "Books",
+      "Electronics",
+      "Fashion",
+      "Grocery",
+      "Health & Personal Care",
+      "Home & Kitchen",
+      "Office Supplies",
+      "Pet Supplies",
+      "Sports & Fitness",
+      "Toys"
+    ],
+    "payment_method": [
+      "Bank Transfer",
+      "Cash on Delivery",
+      "Credit Card",
+      "Debit Card",
+      "Digital Wallet",
+      "PayPal"
+    ],
+    "shipping_method": [
+      "Economy",
+      "Express",
+      "International",
+      "Same Day",
+      "Standard"
+    ],
+    "preferred_contact_channel": [
+      "App Push",
+      "Email",
+      "Phone",
+      "SMS"
+    ]
+  },
+  "numeric_defaults": {
+    "product_weight_kg": {
+      "min": 0.1,
+      "max": 292.6,
+      "median": 0.95,
+      "p05": 0.1,
+      "p95": 9.735
+    },
+    "locker_distance_km": {
+      "min": 0.31,
+      "max": 34.57,
+      "median": 3.31,
+      "p05": 1.25,
+      "p95": 8.86
+    },
+    "account_age_months": {
+      "min": 0.0,
+      "max": 21.0,
+      "median": 9.0,
+      "p05": 1.0,
+      "p95": 21.0
+    },
+    "promised_delivery_days": {
+      "min": 0.0,
+      "max": 15.0,
+      "median": 6.0,
+      "p05": 2.0,
+      "p95": 13.0
+    },
+    "warehouse_processing_hours": {
+      "min": 1.0,
+      "max": 48.0,
+      "median": 12.0,
+      "p05": 3.0,
+      "p95": 34.1
+    },
+    "customer_rating": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 3.0,
+      "p05": 2.0,
+      "p95": 5.0
+    },
+    "delivery_attempts": {
+      "min": 1.0,
+      "max": 3.0,
+      "median": 1.0,
+      "p05": 1.0,
+      "p95": 2.0
+    },
+    "survey_satisfaction_score": {
+      "min": 1.0,
+      "max": 10.0,
+      "median": 6.4,
+      "p05": 3.1,
+      "p95": 9.7
+    },
+    "order_amount_hike_pct": {
+      "min": 11.0,
+      "max": 30.0,
+      "median": 16.3,
+      "p05": 11.0,
+      "p95": 22.4
+    },
+    "support_contact_count": {
+      "min": 0.0,
+      "max": 10.0,
+      "median": 1.0,
+      "p05": 0.0,
+      "p95": 4.0
+    },
+    "estimated_monthly_spend_usd": {
+      "min": 20.0,
+      "max": 737.1,
+      "median": 313.7,
+      "p05": 122.1,
+      "p95": 643.2
+    }
+  },
+  "permutation_importance": [
+    {
+      "Fitur": "support_contact_count",
+      "Importance_Mean": 0.27199,
+      "Importance_Std": 0.006
+    },
+    {
+      "Fitur": "order_amount_hike_pct",
+      "Importance_Mean": 0.09076,
+      "Importance_Std": 0.00757
+    },
+    {
+      "Fitur": "survey_satisfaction_score",
+      "Importance_Mean": 0.08216,
+      "Importance_Std": 0.00812
+    },
+    {
+      "Fitur": "customer_rating",
+      "Importance_Mean": 0.01995,
+      "Importance_Std": 0.00458
+    },
+    {
+      "Fitur": "locker_distance_km",
+      "Importance_Mean": 0.00083,
+      "Importance_Std": 0.00148
+    },
+    {
+      "Fitur": "delivery_attempts",
+      "Importance_Mean": 0.00045,
+      "Importance_Std": 0.00042
+    },
+    {
+      "Fitur": "order_priority",
+      "Importance_Mean": 0.00021,
+      "Importance_Std": 0.00088
+    },
+    {
+      "Fitur": "product_category",
+      "Importance_Mean": -0.00044,
+      "Importance_Std": 0.00091
+    },
+    {
+      "Fitur": "payment_method",
+      "Importance_Mean": -0.00046,
+      "Importance_Std": 0.00088
+    },
+    {
+      "Fitur": "preferred_contact_channel",
+      "Importance_Mean": -0.00049,
+      "Importance_Std": 0.00093
+    },
+    {
+      "Fitur": "promised_delivery_days",
+      "Importance_Mean": -0.00051,
+      "Importance_Std": 0.00093
+    },
+    {
+      "Fitur": "delivery_status",
+      "Importance_Mean": -0.00053,
+      "Importance_Std": 0.00062
+    },
+    {
+      "Fitur": "package_size",
+      "Importance_Mean": -0.00055,
+      "Importance_Std": 0.00063
+    },
+    {
+      "Fitur": "account_age_months",
+      "Importance_Mean": -0.00062,
+      "Importance_Std": 0.00088
+    },
+    {
+      "Fitur": "order_value_band",
+      "Importance_Mean": -0.00074,
+      "Importance_Std": 0.00074
+    },
+    {
+      "Fitur": "warehouse_processing_hours",
+      "Importance_Mean": -0.00075,
+      "Importance_Std": 0.00131
+    },
+    {
+      "Fitur": "shipping_method",
+      "Importance_Mean": -0.00099,
+      "Importance_Std": 0.00053
+    },
+    {
+      "Fitur": "customer_segment",
+      "Importance_Mean": -0.00178,
+      "Importance_Std": 0.00061
+    },
+    {
+      "Fitur": "estimated_monthly_spend_usd",
+      "Importance_Mean": -0.00204,
+      "Importance_Std": 0.00138
+    },
+    {
+      "Fitur": "product_weight_kg",
+      "Importance_Mean": -0.00227,
+      "Importance_Std": 0.00126
+    }
+  ],
+  "mdi_importance_top15": [
+    {
+      "Fitur": "support_contact_count",
+      "Importance": 0.5024
+    },
+    {
+      "Fitur": "survey_satisfaction_score",
+      "Importance": 0.19205
+    },
+    {
+      "Fitur": "order_amount_hike_pct",
+      "Importance": 0.17522
+    },
+    {
+      "Fitur": "customer_rating",
+      "Importance": 0.04507
+    },
+    {
+      "Fitur": "warehouse_processing_hours",
+      "Importance": 0.01237
+    },
+    {
+      "Fitur": "estimated_monthly_spend_usd",
+      "Importance": 0.01184
+    },
+    {
+      "Fitur": "locker_distance_km",
+      "Importance": 0.01049
+    },
+    {
+      "Fitur": "product_weight_kg",
+      "Importance": 0.00898
+    },
+    {
+      "Fitur": "account_age_months",
+      "Importance": 0.00878
+    },
+    {
+      "Fitur": "promised_delivery_days",
+      "Importance": 0.00548
+    },
+    {
+      "Fitur": "order_priority",
+      "Importance": 0.00396
+    },
+    {
+      "Fitur": "order_value_band",
+      "Importance": 0.00248
+    },
+    {
+      "Fitur": "package_size",
+      "Importance": 0.00187
+    },
+    {
+      "Fitur": "preferred_contact_channel_Phone",
+      "Importance": 0.00112
+    },
+    {
+      "Fitur": "customer_segment_Consumer",
+      "Importance": 0.00111
+    }
+  ],
+  "dataset_stats": {
+    "raw_rows": 25000,
+    "raw_cols": 27,
+    "duplicate_rows_removed": 5842,
+    "clean_rows": 19158,
+    "clean_features": 20,
+    "train_rows": 15326,
+    "test_rows": 3832,
+    "return_rate_pct": 25.0
+  }
+}
