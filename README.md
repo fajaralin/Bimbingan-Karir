@@ -51,35 +51,3 @@ streamlit run app.py
 ```
 
 Aplikasi akan berjalan di `http://localhost:8501`.
-
----
-
-## ☁️ Panduan Pengumpulan 3 Luaran Wajib
-
-### 1. Link Notebook Google Colab
-1. Buka [Google Colab](https://colab.research.google.com/) -> **File -> Upload notebook** -> pilih `Capstone_BK_DS_Ecommerce_Return.ipynb`.
-2. Notebook sudah dilengkapi kode unduh otomatis dataset Kaggle jika file CSV belum ada, dan seluruh output + grafik sudah tersimpan di dalamnya. Anda dapat klik **Runtime -> Run all** untuk memverifikasi ulang di Colab.
-3. Klik tombol **Share** (kanan atas) -> ubah akses menjadi **Anyone with the link (Viewer)** -> salin tautannya.
-
-### 2. Unggah ke GitHub & Deploy ke Streamlit Cloud
-1. Buat repository baru (Public) di GitHub, misalnya `capstone-bk-ds-ecommerce-return`.
-2. Dari folder proyek ini, jalankan:
-   ```bash
-   git init
-   git add app.py requirements.txt .streamlit models Capstone_BK_DS_Ecommerce_Return.ipynb README.md .gitignore
-   git commit -m "Capstone Project Bimbingan Karir Data Science - Ecommerce Return Prediction"
-   git branch -M main
-   git remote add origin https://github.com/<USERNAME_GITHUB_ANDA>/capstone-bk-ds-ecommerce-return.git
-   git push -u origin main
-   ```
-   *(Catatan: `BK_DS_Ecommerce_Return.csv` tidak wajib di-push untuk Streamlit Cloud karena aplikasi hanya membutuhkan `models/best_return_model.joblib` dan `models/model_metadata.json`, namun boleh disertakan karena ukurannya hanya ~4 MB).*
-3. Buka [Streamlit Community Cloud](https://share.streamlit.io/) -> Login dengan GitHub -> klik **Create app** -> **Deploy a public app from GitHub**.
-4. Isi konfigurasi:
-   - **Repository:** `<USERNAME_GITHUB_ANDA>/capstone-bk-ds-ecommerce-return`
-   - **Branch:** `main`
-   - **Main file path:** `app.py`
-5. Klik **Deploy!** Tunggu 1–3 menit hingga aplikasi aktif secara publik, lalu uji form prediksi & salin URL publiknya.
-
-### 3. Video Presentasi Individu (YouTube)
-- Durasi wajib **10–15 menit**, diunggah ke YouTube dengan visibilitas **Public** atau **Unlisted** (jangan *Private*).
-- Gunakan panduan skrip terstruktur di file `PANDUAN_PRESENTASI_YOUTUBE.md`.
